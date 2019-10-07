@@ -6,17 +6,19 @@ Get events
 Event JSON object (example below)
 ```
 [{
-    "desc": "Some Nice Event",
-    "fee": {
-        "cs": 50,
-        "ieee": 100,
-        "non": 150
-    },
-    "group": 1,
-    "id": "d43b911d065141e4b1ef8939ab2aac6f",
-    "image": "link",
-    "register": "open",
-    "title": "Event Two"
+    "id":"aaab867d14c44a598c15b7e797561898",
+    "title":"Event 5ive",
+    "image":"http://cdn.nisb.in/events/sample.png",
+    "desc":"Some Nice Event",
+    "register":"close",
+    "group":1,
+    "venue":"GJB,NIE",
+    "timestamp":"2019-09-05T17:08:05.634+00:00",
+    "fee":{
+        "ieee" : 100,
+        "non" : 150,
+        "cs" : 50
+    }
 }]
 ```
 #### example curl request
