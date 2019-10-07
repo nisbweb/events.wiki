@@ -6,7 +6,8 @@ Hi Welcome to NISB Events Wiki!
 3. reg
 4. regs
 
-Events Basic Structure
+
+## Events Basic Structure
 ```json
 {
     "id":"aaab867d14c44a598c15b7e797561898",
