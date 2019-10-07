@@ -25,7 +25,7 @@ curl -i -X PUT \
 '{
     "id":"44547cba47044128b5bde8b3294893ae",
     "topic":"general",
-  	"topicid":"general",
+    "topicid":"general",
     "message":"no more message",
     "data":{},
     "timestamp":"2019-09-06T17:09:37.540+00:00"
@@ -41,7 +41,7 @@ curl -i -X POST \
    -d \
 '{
     "topic":"general",
-  	"topicid" : "general",
+    "topicid" : "general",
     "message":"some more message",
     "data":{}
 }
